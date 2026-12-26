@@ -1,3 +1,5 @@
+> Originally built by [Vamsi Krishna Dasari](https://github.com/dasarivamsikrishna07). Copied here with the author's permission.
+
 # RepoScope
 
 Given a bug report, find the files and functions that need to change. RepoScope builds a code
